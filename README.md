@@ -6,6 +6,11 @@ Launcher Android TV yang modern, minimalis, dan fungsional dengan nuansa lokal I
 
 ![Tampilan Utama](assets/home-1.jpg)
 
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/Berrsss/nusantara-tv-releasetv?label=Versi%20Terbaru&color=0ea5e9" alt="Versi Terbaru">
+  <img src="https://img.shields.io/github/downloads/Berrsss/nusantara-tv-releasetv/total?label=Total%20Download&color=22c55e" alt="Total Download">
+  <img src="https://img.shields.io/github/license/Berrsss/nusantara-tv-releasetv?label=Lisensi&color=f59e0b" alt="Lisensi">
+</p>
 ## ✨ Fitur Utama
 
 ### 1. Widget & Informasi
@@ -43,3 +48,8 @@ Proyek ini dilisensikan di bawah [MIT License](LICENSE). Anda bebas menggunakan,
 
 © 2026 Riielt | one9irl  
 Dilisensikan di bawah [MIT License](LICENSE).
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/Berrsss/nusantara-tv-releasetv?label=Versi%20Terbaru&color=0ea5e9" alt="Versi Terbaru">
+  <img src="https://img.shields.io/github/downloads/Berrsss/nusantara-tv-releasetv/total?label=Total%20Download&color=22c55e" alt="Total Download">
+  <img src="https://img.shields.io/github/license/Berrsss/nusantara-tv-releasetv?label=Lisensi&color=f59e0b" alt="Lisensi">
+</p>
